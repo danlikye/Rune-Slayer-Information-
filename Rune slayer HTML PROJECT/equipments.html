@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Equipments | Rune Slayer</title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body { font-family:'Roboto',sans-serif; background: linear-gradient(to bottom,#1a1a2e,#162447,#1f4068); color:#fff; margin:0; padding:0; }
+header, footer { text-align:center; padding:2rem; background:rgba(0,0,0,0.7); border-top:2px solid #fca311; }
+header { font-family:'Press Start 2P', cursive; font-size:2rem; border-bottom:2px solid #fca311; }
+nav ul { display:flex; justify-content:center; list-style:none; padding:0; margin:0; }
+nav ul li { margin:0 1.5rem; }
+nav ul li a { color:#fca311; text-decoration:none; font-weight:bold; }
+nav ul li a:hover { color:#e5e5e5; }
+main { padding:2rem; max-width:1200px; margin:auto; }
+section { background:rgba(0,0,0,0.5); padding:2rem; margin-bottom:2rem; border-radius:10px; }
+h2 { color:#fca311; margin-bottom:1rem; }
+table { width:100%; border-collapse:collapse; text-align:center; }
+th, td { border:1px solid #444; padding:0.8rem; }
+th { background:#0f0f1f; color:#fca311; }
+tr:nth-child(even) { background:rgba(255,255,255,0.05); }
+.weapon-link { color:#4fc3f7; text-decoration:none; }
+.weapon-link:hover { text-decoration:underline; }
+.weapon-img {
+    width: 100px;   /* updated */
+    height: auto;   /* maintain aspect ratio */
+    object-fit: cover;
+    border-radius: 4px;
+}
+.weapon-btn { background:#fca311; color:#000; border:none; padding:12px 18px; font-weight:bold; cursor:pointer; border-radius:6px; text-decoration:none; display:inline-block; margin:0.2rem; }
+.weapon-btn:hover { background:#ffb703; }
+</style>
+</head>
+
+<body>
+<header>Equipments</header>
+
+<nav>
+<ul>
+<li><a href="home.html">Home</a></li>
+<li><a href="about.html">About the Game</a></li>
+<li><a href="equipments.html">Equipments</a></li>
+<li><a href="map.html">Map Layout & Locations</a></li>
+<li><a href="contact.html">Contact Me</a></li>
+<li><a href="class.html">Classes</a></li>
+</ul>
+</nav>
+
+<main>
+
+<!-- Weapon Type Buttons -->
+<section>
+<h2>Weapon Types</h2>
+<a href="#swords" class="weapon-btn">Swords</a>
+<a href="#daggers" class="weapon-btn">Daggers</a>
+<a href="#bows" class="weapon-btn">Bows</a>
+<a href="#staffs" class="weapon-btn">Staffs</a>
+</section>
+
+<!-- Armor Type Buttons -->
+<section>
+<h2>Armor Types</h2>
+<a href="#light" class="weapon-btn">Light Armor</a>
+<a href="#medium" class="weapon-btn">Medium Armor</a>
+<a href="#heavy" class="weapon-btn">Heavy Armor</a>
+</section>
+
+<!-- Weapons Sections -->
+<section id="swords">
+<h2>Swords</h2>
+<table>
+<tr><th>Image</th><th>Name</th><th>Damage/Stats</th></tr>
+<tr>
+<td><img class="weapon-img" src="https://th.bing.com/th/id/OIP.ScR1bpkZhQh_I5HRwwxvCwHaG7?w=183&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3" alt="Copper Sword"></td>
+<td><a class="weapon-link" href="#">Copper Sword</a></td>
+<td>Base Damage: 5</td>
+</tr>
+<tr>
+    <td><img class="weapon-img" src="https://th.bing.com/th/id/OIP.Gsci2RexX09-dDh9zMNiIgHaFn?w=214&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3" alt="Iron Sword"></td>
+    <td><a class="weapon-link" href="#">Iron Sword</a></td>
+    <td>Base Damage: 7</td>
+
+</tr>
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/2/29/Lions_Claw_Held.png/revision/latest?cb=20250317163047" alt="Lions Claw"></td>
+<td><a class="weapon-link" href="#">Lions Claw</a></td>
+<td>Base Damage: 12 <br> Bonus: <br> 7 Strength <br> 5 spirit</td>
+</tr>
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/0/04/Viridian_Equipped.png/revision/latest?cb=20250311210746" alt="Virvidian"></td>
+<td><a class="weapon-link" href="#">Virvidian</a></td>
+<td>Base Damage: 15<br> Bonus: <br>+24 Strength<br>+6 Stamina<br>+1% Crit Chance<br>+3% Physical Pierce <br> Effects: <br> 
+Applies a debuff called "Blighted" that reduces their defense by 5% and is stackable.</td>
+</tr>
+
+<tr>
+    <td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/3/36/Static-assets-upload1209272636595573126.webp/revision/latest?cb=20250807111002" alt="Runic Cutclass"></td>
+    <td><a class="weapon-link" href="#">Runic Cutclass</a></td>
+    <td>Base Damage: 17 <br> Bonus: <br> +27 Strength <br> +10 Agility+ <Br> 2% Crit Chance <br> +4% Physical Pierce</td>
+
+</tr>
+</table>
+</section>
+
+<section id="daggers">
+<h2>Daggers</h2>
+<table>
+<tr><th>Image</th><th>Name</th><th>Damage/Stats</th></tr>
+<tr>
+<td><img class="weapon-img" src="https://th.bing.com/th/id/OIP.xT1biQaRzep-5MJk0ykxagAAAA?w=122&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3" alt="Copper Dagger"></td>
+<td><a class="weapon-link" href="#">Copper Dagger</a></td>
+<td>Base Damage: 4</td>
+</tr>
+
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/0/01/Serpent_Dagger_Model.png/revision/latest?cb=20250313213038" alt="Serpent Dagger"></td>
+<td><a class="weapon-link" href="#">Serpent Dagger</a></td>
+<td>Base Damage: 10<br> Bonus: <br> +4 Spirit <br> +8 Agility <br> Effect: <br> 8% Chance to inflict poison.</td>
+</tr>
+
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/6/6b/Ragnarok_Model.png/revision/latest?cb=20250303072653" alt="Ragnarok"></td>
+<td><a class="weapon-link" href="#">Ragnarok</a></td>
+<td>Base Damage: 13 <br> Bonus: <br> +23 Agility <br> +5 Stamina <br> 2% Critical Chance: <Br> >Passives: <br> Dragon’s Roar: Critical hits with Ragnarok's M1 and Weapon art unleashes a dragon’s roar, slowing all affected targets by 20% for 6 seconds.</td>
+</tr>
+
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/4/4d/DreadDagger.png/revision/latest?cb=20250330151608" alt="Dread Dagger"></td>
+<td><a class="weapon-link" href="#">Dread Dagger</a></td>
+<td>Base Damage: 15 <br> Bonus: <br> +5 Spirit <Br> +20 Agility<br> +3% Crit Chance <br> Effect: <br> Landing a hit with Dread Dagger will cause a stack of Lesser Dread to form on the enemy, causing them to take % damage upon full stacks.</td>
+</tr>
+
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/8/88/Void_frost.png/revision/latest?cb=20250701081339" alt="Void Frost"></td>
+<td><a class="weapon-link" href="#">Void Frost</a></td>
+<td>Base Damage: 14 <br>  Stats: <br> +20 Agility <br> +2 Stamina <br> +2% Crit Chance<br> +1% Physical Pierce <br> Passives: <br> Hitting your opponent with a m1 starts a stack of void, each hit that lands will procs a 1% stack with a max stack being 10% of weakness (reducing the damage of your opponent), if not reapplied the stacks will diminish after 4 seconds.</td>
+</tr>
+</table>
+</section>
+
+<section id="bows">
+<h2>Bows</h2>
+<table>
+<tr><th>Image</th><th>Name</th><th>Damage/Stats</th></tr>
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/6/6b/Real_Pine_Bow.png/revision/latest?cb=20250630121226" alt="Pine Bow"></td>
+<td><a class="weapon-link" href="#">Pine Bow</a></td>
+<td>Base Damage: 5</td>
+</tr>
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/c/ca/ArachnidsShot.png/revision/latest?cb=20250403173632" alt="Arachnids Shot"></td>
+<td><a class="weapon-link" href="#">Arachnids Shot</a></td>
+<td>Base Damage: 12 <br> Bonus : <Br> +19 Agility <br> +3 Spirit <br> +2% <br>Effects: <br> Chance on basic attack to fire a spread of string shots.</td>
+</tr>
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/b/b0/Dire_Bear_Bow.png/revision/latest?cb=20250317142146" alt="Direbear Bow"></td>
+<td><a class="weapon-link" href="#">Dire Bear Bow</a></td>
+<td>Base Damage: 12 <Br> Bonus : <br> +3 Spirit <br> +16 Agility <br> +3 Stamina <br> Effects: <Br> The more hungry you are the bigger the physical damage buff.</td>
+</tr>
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/c/c4/Vermillion.png/revision/latest/scale-to-width-down/536?cb=20250309081823" alt="Vermillion"></td>
+<td><a class="weapon-link" href="#">Vermillion</a></td>
+<td>Base Damage : 13 <br> Bonus : <br> +26 Agility <br> +8 Spirit <br> +2% Critical Strike Chance <br> Effects: <br>  Critical hits with Vermillion unleash a burst of fiery arrows that strike additional enemies in a small radius around the target.</td>
+</tr>
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/8/8e/Boreastria.png/revision/latest?cb=20250701125942" alt="Boreastria"></td>
+<td><a class="weapon-link" href="#">Boreastria</a></td>
+<td>Base Damage : 15 <br> Bonus : <br> +10 Spirit <br> +30 Agility <br> +4% Crit Chance <br> Effects : <br> Landing an M1 or a Critical Attack will cause an Ice Spike to summon above the target's head, knocking away those hit. Has a 10 second cooldown before it can be proc'd again.</td>
+</tr>
+</table>
+</section>
+
+<section id="staffs">
+<h2>Staffs</h2>
+<table>
+<tr><th>Image</th><th>Name</th><th>Damage/Stats</th></tr>
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/5/50/Arachnids_staff.png/revision/latest?cb=20250308021149" alt="Arachnids Staff"></td>
+<td><a class="weapon-link" href="#">Arachnids Staff</a></td>
+<td>Base Damage :11 <br> Bonus : <br> +26 Intellect <br> +4 Spirit <br> +1% Magic Crit Chance <br> RangeClose - Medium <br> Effect : <br> Chance on magic hit to summon a pool of venom beneath the target.</td>
+</tr>
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/8/81/Armageddon.webp/revision/latest?cb=20250309033256" alt="Armageddon"></td>
+<td><a class="weapon-link" href="#">Armageddon</a></td>
+<td>Base Damage: 12 <br> Bonus : <br>  +34 Intellect <br>  +8 Spirit <br> +3% Magic Critical Chance <br> RangeClose - Medium <br> Effects : <br> Hellfire: Every time you deal damage with a spell, a burst of hellfire will erupt from your target. This effect has a cooldown of 6 seconds./td>
+</tr>
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/4/4c/Revenant%27s_Grasp.png/revision/latest?cb=20250714142211" alt="Revenant Grasp"></td>
+<td><a class="weapon-link" href="#">Revenant Grasp</a></td>
+<td>Base Damage : 13 <br> Bonus : <br> +25 Intellect <br> +15 Spirit <br> +3% Magic Crit Chance <br> RangeClose - Medium <br> Effect : <Br> With every perfected magical strike, build lesser-dread on your enemies. Upon fully proccing the dread, enemies shall receive 5% of their maximum health damage.</td>
+</tr>
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/5/59/Suveriastaff.png/revision/latest?cb=20250404173335" alt="Suveria's Staff"></td>
+<td><a class="weapon-link" href="#">Suveria's Staff</a></td>
+<td>Base Damage : 11 + <br> 8 Holy Damage <br> Bonus : <br> +10 Intellect <br> +25 Spirit <br> +2% Magic Crit Chance <br> RangeClose - Medium <br> Effect : <br> Landing a Perfect Magic Strike will cause a Healing area to spawn. Everyone in your party that is inside the circle will be healed.</td>
+</tr>
+
+</table>
+</section>
+
+<!-- Armor Sections -->
+<section id="light">
+<h2>Light Armor</h2>
+<table>
+<tr><th>Image</th><th>Name</th><th>Stats</th></tr>
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/7/73/Arachnids_set.png/revision/latest?cb=20250826153644" alt="Arachnids_set"></td>
+<td><a class="weapon-link" href="#">Arachnid Set</a></td>
+<td>Armour : 582 <br> Bonus : <br>  +48 Intellect <br> +12 Spirit <br> +3% Magic Crit Chance	<br></td>
+</tr>
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/d/d5/Boreal_Gi_set.png/revision/latest/scale-to-width-down/180?cb=20250830222754" alt="Boreal Gi Set"></td>
+<td><a class="weapon-link" href="#">Boreal Gi Set</a></td>
+<td>Armour : 1008 <br> Bonus : <br> +57 Strength <br> +27 Stamina <br> +36% Cold Resistance <br> +39% Buff Duration <Br> +30% Tundra Visibility</td>
+</tr>
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/b/bf/Boreal_Inquistor_set.png/revision/latest?cb=20250826055039" alt="Boreal_Inquistor_set"></td>
+<td><a class="weapon-link" href="#">Boreal Inquisitor Set</a></td>
+<td> Armour : 426  <br> Bonus : <br> +54 Intellect <br> +9% Magic Crit Chance <br> +36% Cold Resistance <br> +33% Buff Duration <br> +30% Tundra Visibility</td>
+</tr>
+</table>
+</section>
+
+<section id="medium">
+<h2>Medium Armor</h2>
+<table>
+<tr><th>Image</th><th>Name</th><th>Stats</th></tr>
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/0/03/Elder_angry_tree_set.png/revision/latest?cb=20250826153807" alt="Elder_angry_tree_set"></td>
+<td><a class="weapon-link" href="#">Elder Treant Set</a></td>
+<td>Armour : 705 <Br> Bonus : <br> +15 Spirit <br> +30 Agility</td>
+</tr>
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/e/e8/Cyclop_medium_set.png/revision/latest?cb=20250828124527" alt="Cyclop_medium_set"></td>
+<td><a class="weapon-link" href="#">Cyclops Medium Set</a></td>
+<td>Armour : 609 <br> Bonus: <br> +21 Agility <Br> +9 Stamina <br> +6% Crit Chance <br> +24% Cold Resistance <br> +15% Tundra Visibility</td>
+</tr>
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/5/55/Mammoth_Ranger_set.png/revision/latest/scale-to-width-down/203?cb=20250829203543" alt="Mammoth_Ranger_set"></td>
+<td><a class="weapon-link" href="#">Mammoth Ranger Set</a></td>
+<td> Armour : 789 <br> Bonus: <br> +54 Agility <Br> +24 Stamina <br> +45% Cold Resistance <Br> +36% Buff Duration <br> +45% Tundra Visibility</td>
+</tr>
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/7/77/Everwinter_set.png/revision/latest/scale-to-width-down/197?cb=20250830222410" alt="Everwinter Set"></td>
+<td><a class="weapon-link" href="#">Everwinter Set</a></td>
+<td>Armour : 1080 <br> Bonus : <br> +15 Strength <br> +45 Agility <br> +6 Stamina <br> +9% Crit Damage <br> +6% Speed Boost <br> +30% Cold Resistance <br> +30% Tundra Visibility</td>
+</tr>
+</table>
+</section>
+
+<section id="heavy">
+<h2>Heavy Armor</h2>
+<table>
+<tr><th>Image</th><th>Name</th><th>Stats</th></tr>
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/b/b6/Cyclop_heavy_set.png/revision/latest/scale-to-width-down/191?cb=20250828124612" alt="Cyclop_heavy_set"></td>
+<td><a class="weapon-link" href="#">Cyclops Heavy Set</a></td>
+<td>Armour : 1200 <br> Bonus : <br> +54 Strength <Br> +9% Crit Defense <br> +27% Cold Resistance <Br> +15% Tundra Visibility</td>
+</tr>
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/9/9d/Brimfrost_set.png/revision/latest/scale-to-width-down/203?cb=20250828223709" alt="Brimfrost_set"></td>
+<td><a class="weapon-link" href="#">BrimFrost Set</a></td>
+<td>Armour : 1800 <br> Bonus : <br> +90 Strength <br> +12 Spirit <br> +45% Cold Resistance <br> +45% Buff Duration <br> +30% Tundra Visibility</td>
+</tr>
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/0/00/Mammoth_Warrior_set.png/revision/latest/scale-to-width-down/260?cb=20251216144246" alt="Mammoth_Warrior_set"></td>
+<td><a class="weapon-link" href="#">Mammoth Warrior Set</a></td>
+<td>Armour : 2100 <br> Bonus : <Br> +54 Strength <br> +12 Stamina <br> -3% Speed Boost <Br> +21% Magic Resistance <br> +60% Cold Resistance <br> +30% Buff Duration <br> +30% Tundra Visibility</td>
+</tr>
+<tr>
+<td><img class="weapon-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/6/62/Frostscale_set.png/revision/latest/scale-to-width-down/199?cb=20250830002410" alt="Heavy Plate"></td>
+<td><a class="weapon-link" href="#">Heavy Plate Armor</a></td>
+<td>Armour : 1875 <br> Bonus : <br> +72 Strength <Br> +6 Stamina <Br> +6% Crit Defense <br> +12% Magic Resistance <br> +45% Cold Resistance <br> +30% Buff Duration <br> +30% Tundra Visibility</td>
+</tr>
+
+</table>
+</section>
+
+</main>
+
+<footer>&copy; 2026 Rune Slayer. All rights reserved.</footer>
+</body>
+</html>

@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classes | Rune Slayer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family:'Roboto', sans-serif;
+    background: linear-gradient(to bottom, #1a1a2e, #162447, #1f4068);
+    color:#fff;
+}
+
+header {
+    background: rgba(0,0,0,0.7);
+    padding:2rem;
+    text-align:center;
+    font-family:'Press Start 2P', cursive;
+    font-size:2rem;
+    border-bottom:2px solid #fca311;
+}
+
+nav {
+    background: rgba(0,0,0,0.6);
+    padding:1rem 0;
+}
+
+nav ul {
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+nav ul li { margin:0 1.5rem; }
+
+nav ul li a {
+    color:#fca311;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav ul li a:hover { color:#e5e5e5; }
+
+main {
+    padding:2rem;
+    max-width:1200px;
+    margin:auto;
+}
+
+section {
+    background: rgba(0,0,0,0.5);
+    padding:2rem;
+    margin-bottom:2rem;
+    border-radius:10px;
+}
+
+h2 {
+    color:#fca311;
+    margin-bottom:1rem;
+}
+
+table {
+    width:100%;
+    border-collapse:collapse;
+    margin-bottom:1.5rem;
+}
+
+th, td {
+    border:1px solid #444;
+    padding:0.8rem;
+    text-align:center;
+}
+
+th {
+    background:#0f0f1f;
+    color:#fca311;
+}
+
+.class-img {
+    width:100px;
+    border-radius:6px;
+}
+
+.subclass-table th {
+    background:#1f2933;
+}
+
+.subclass-title {
+    color:#ffb703;
+    margin-bottom:0.5rem;
+}
+
+footer {
+    text-align:center;
+    padding:1rem;
+    background: rgba(0,0,0,0.7);
+    border-top:2px solid #fca311;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+Classes
+</header>
+
+<nav>
+<ul>
+    <li><a href="home.html">Home</a></li>
+    <li><a href="about.html">About the Game</a></li>
+    <li><a href="equipments.html">Equipments</a></li>
+    <li><a href="classes.html">Classes</a></li>
+    <li><a href="map.html">Map Layout & Locations</a></li>
+    <li><a href="contact.html">Contact Me</a></li>
+</ul>
+</nav>
+<Style>
+.class-link { color:#4fc3f7; text-decoration:none; }
+.class-link:hover { text-decoration:underline; }
+.class-img {
+    width: 200px;   
+    height: auto;      
+    object-fit: cover;
+    border-radius: 4px;
+}
+</Style>
+<main>
+
+<section>
+<h2>Playable Classes & Subclasses</h2>
+
+<!-- WARRIOR -->
+<table>
+<tr>
+    <th>Image</th>
+    <th>Class</th>
+    <th>Role</th>
+    <th>Description</th>
+</tr>
+<tr>
+    <td><img class="class-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/8/81/WarriorIcon.png/revision/latest/scale-to-width-down/1000?cb=20250320211706"></td>
+    <td>Warrior</td>
+    <td>Damage + Tank</td>
+    <td>"Courage, above all things, is the first quality of a warrior."</td>
+</tr>
+</table>
+
+<p class="subclass-title">Warrior Subclasses</p>
+<table class="subclass-table">
+<tr>
+    <th>Subclass</th>
+    <th>Specialty</th>
+    <th>Description</th>
+</tr>
+<tr>
+    <td>Knight</td>
+    <td>Tank</td>
+    <td> <h4>Abilities</h4> <br> <strong>Level 30 :</strong> Exhaust -  Use up your posture. Gain damage reduction for a set time. <br> - Remove All your accumulated posture and gain upward of 52% Damage Reduction basedon posture removed <br> <strong>level 33:</strong> Shield Slam- Slam your shield on the ground, putting the attention of nearby enemies to yourself. <br> <strong>Level 38: </strong> Shield Crash - Charge with your shield, blocking and hitting anything in your path. <br> <strong>Level 43:</strong> Taunting Roar - Clank your shield three times, sending shockwaves provoking anything nearby, forcing hostile creatures to focus their attacks on you.<br> <strong>Level 48: </strong>Bastion Field - Stand your ground forming a protective field at your feet. Allies within the field take reduced damage (30%), while absorbed damage is redirected into your Shield Bar. <br> <h4>Passives</h4> <strong>Level 30 : </strong> Fortress - When using a sheild skill that causes you to block, you cannot be guard broken <br> <strong> Level 30 : </strong> Iron Will - Absorb a portion of damage of nearby party members. <br> - Said absorbed damage can be resisted further by your armour or damage reduction effects</td>
+</tr>
+<tr>
+    <td>Berserker</td>
+    <td>Damage + Sustainability</td>
+    <td><h4>Abilities</h4> <strong> Level 30:</strong> Enrage = Enter an enraged state, gaining hyperarmor, 25% damage boost, and 25% speed boost for 8 seconds. <br> <Strong>Level 38: </Strong>Blood Thirst - Strike twice. Both heals the user on hit. <br> <strong> Level 43: </strong>Blood Surge - Channel your rage into a surge of blood, consuming your rage for a significant portion of your health.<br> <strong>LEvel 48:</strong> Blood Rage - Channel your rage into a crushing slam, dealing massive damage and restoring a portion of your health. <br> <h4>Passives</h4> <br> <strong>Level 30: </strong> Rage - Whilst in combat, a Rage bar will increase. Rage can be used to activate Berserker abilities. <br> <strong>Level 30: </strong>Blood Lust - Gain physical damage and life-steal based on missing health. <br> <strong>Level 30: </strong> Blood Craze - Killing enemies gives a 30% speed buff for 8 seconds and 25 Rage.</td>
+</tr>
+<tr>
+    <td>Sword Master</td>
+    <td>High damage + Counter + Mobility</td>|
+    <td><h4>Abilities</h4> <br> <strong>level 30: Field - Places a large field around you. Enemies in the Field will be hit when Flicker Strike is activated. <br> <strong>Level 30: </strong>Level 30: Flicker Strike - Thrust in front of you. If a field has been placed, the thrust chains to other enemies, until all enemies have been hit. <br> <strong>Level 40: </strong>Flicker Counter - A counter that when activated, allows you to flicker to your target and chain trough all enemies inside <br> <h4>Passives</h4> <strong>Level 30: </strong>Bulwarks Might - Gain bonus strength, scaling with total armor (+3.5% scaling). <br> <strong>Level 38: </strong>Flux - When you land an attack within your field, you gain flux. Each 20% flux causes Flicker Strike to hit your primary target an additional time.</td>
+</tr>
+</table>
+
+<!-- ROGUE -->
+<table>
+<tr>
+    <th>Image</th>
+    <th>Class</th>
+    <th>Role</th>
+    <th>Description</th>
+</tr>
+<tr>
+    <td><img class="class-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/d/d1/ThiefIcon.png/revision/latest?cb=20250320211814"></td>
+    <td>Thief</td>
+    <td>Damage + Mobility</td>
+    <td>"The only way to deal with an unfree world is to become so absolutely free that your very existence is an act of rebellion."</td>
+</tr>
+</table>
+
+<p class="subclass-title">Rogue Subclasses</p>
+<table class="subclass-table">
+<tr>
+    <th>Subclass</th>
+    <th>Specialty</th>
+    <th>Description</th>
+</tr>
+<tr>
+    <td>Assassin</td>
+    <td>Burst Damage</td>
+    <td><h4>Abilities</h4>> <strong> Level 30:</strong> Veil - Enter a state of invisibility <br> <strong>Level 33: </strong>Shadow Step - Teleport behind a distant target. <br> <strong>Level 38: </strong> Level 38: Gouge - Seize a human target and slash their eyes, leaving them blinded. <br> <strong>Level 43: </strong> mirage blade - vanish into the shadows, swiftly evading all moves and delivering a final slash at the end of the dance (usable when veiled) <br> <strong>Level 48: </strong> Thousand weapons - Enter a deadly dance and unleash a rapid flurry of weapons ahead of you <br> <h4>Passives</h4> <br> <strong> Level 35: </strong>Greater Initiative - If you land the first hit, that hit deals 50% bonus damage. </td>
+</tr>
+<tr>
+    <td>Ninja</td>
+    <td>Confusion + Speed</td>
+    <td><h4>Abilities</h4><br><strong>Level 30: </strong> Rising Fang - Slash upwards, launching you and your target into the air. <br> <strong>Level 30:</strong> Rend - Dash through your enemies, launching them into the air on impact. <br> <strong> Level 43: </strong>Shadow Knives - Throws 3 unrelenting shadow knives that home in on a target. <br> <strong> Level 48: </strong> Mirage Clone - Leave behind a spectral clone. After a small duration swap place with with the spectral clone which mimics your most recent move (Thief Move). <br> <h4>Passives</h4> <br> <strong>Level 30: </strong> Sky Rend - Landing Rising Fang grants the ability to utilize Sky Rend <br> <strong> Level 38: </strong> Shukuchi - Makes your dash instant</td>
+</tr>
+</table>
+
+<!-- MAGE -->
+<table>
+<tr>
+    <th>Image</th>
+    <th>Class</th>
+    <th>Role</th>
+    <th>Description</th>
+</tr>
+<tr>
+    <td><img class="class-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/d/dc/MagicianIcon.png/revision/latest/scale-to-width-down/164?cb=20250320211902"></td>
+    <td>Magician</td>
+    <td>Magic / DPS</td>
+    <td>“Magic is the fabric of the unbelievable, woven with the thread of wonder.”</td>
+</tr>
+</table>
+
+<p class="subclass-title">Mage Subclasses</p>
+<table class="subclass-table">
+<tr>
+    <th>Subclass</th>
+    <th>Element</th>
+    <th>Description</th>
+</tr>
+<tr>
+    <td>Warlock</td>
+    <td>Summoner</td>
+    <td><h4>Abilities</h4><br><strong>Level 30: </strong>Soul Steal - Deal moderate damage to a target. If this finishes off a mob, you gain some health. If this mob is near your level, you steal their soul, increasing Soul count. Instantly kills enemies under half a bar of health. <br> <strong>Level 37: </strong>Demonic Sacrifice - Sacrifice your demon to gain a buff <br> - Sacrificing Fiend- Gives 2% max HP every 4 seconds for 30 minutes.<br> - Sacrificing Imp - 10% Intellect scaling damage for 30 minutes. <br> <strong>Level 43: </strong> Soul Exchange - Exchange your lifeforce and souls to channel life into your summoned creature while also gain mana back.<br> <h4>Passives</h4> <br> <strong>Level 30: </strong>Souls - Gives a resource bar that counts the Souls you've collected. Souls are lost when summons die. Souls save across servers. <br> <Strong>Level 30: </Strong> Summon Imp - Summons an Imp to fight for you. Costs 25% of your Souls. <br> <strong>Level 30: </strong> Summon Fiend - Summons a Fiend to fight for you. Costs 75% of your Souls. <br> <strong>Level 30: </strong> Sacrifice - Sacrifice your current summon, refunding their soul cost. </td>
+    
+</tr>
+<tr>
+    <td>Sorcerrer</td>
+    <td>Arcane</td>
+    <td><h4>Abilities</h4><br><strong>Level 30: </strong>Arcane Explosion - Consume an Arcane Charge to unleash a powerful explosion around you. <br><strong>Level 35: </strong>Arcane Finale - Smites foes down with a large orbital laser that does an ungodly amount of damage, but it comes at a huge cost of mana and 4 arcane charges. <br> <strong>Level 43: </strong>Arcane Pulse - Casting this on a target already struck by a spell grants an arcane charge. <br><strong>Level 48: </strong>Arcane Vortex - Consume 2 Arcane Charge to unleash a vortex which drags enemies caught towards the center. <br> <h4>Passives</h4> <br> <strong>Level 30: </strong> Arcane Charges - Landing a spell/weapon art has a chance to grant an Arcane charge. <br> -The odds of gaining a charge increase with damage dealt <br> - Arcane Charges (the associated buff to count them) last 1 minute, and their duration are refreshed when gained/spent. <br> <strong>Level 30: </strong> Arcane Mend - Restore yourself with 2 Arcane charges. </td>
+</tr>
+</table>
+
+<!-- ARCHER -->
+<table>
+<tr>
+    <th>Image</th>
+    <th>Class</th>
+    <th>Role</th>
+    <th>Description</th>
+</tr>
+<tr>
+    <td><img class="class-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/f/f5/ArcherIcon.png/revision/latest?cb=20250320211759"></td>
+    <td>Archer</td>
+    <td>Ranged / DPS</td>
+    <td>“Every hunter has a story; it’s woven into the fabric of their being.”</td>
+</tr>
+</table>
+
+<p class="subclass-title">Archer Subclasses</p>
+<table class="subclass-table">
+<tr>
+    <th>Subclass</th>
+    <th>Specialty</th>
+    <th>Description</th>
+</tr>
+<tr>
+    <td>Sharpshooter</td>
+    <td>Precision + burst damage</td>
+    <td><h4>Abilities</h4><br><strong>Level 30</strong> Ballistic Shot - A swift pull shot that drops rapidly.<br><strong>Level 35: </strong> Dragon Piercer - Fires a powerful shot <br><strong>Level 43: </strong> Tracer Shot - Fire a powerful homing shot. <br> <strong>Level 48</strong> Focused aim- Enter in a deep state of concentration. While in that stance, you cannot move, but any ability becomes uninterruptible and is empowered <br> <h4>Passive</h4> <br><strong>Level 33: </strong>Double Tap - Ballistic Arrow has a chance to fire 2 arrows. <br> <strong>Level 38: </strong> Piercing Focus- Landing a Ballistic Shot lowers the cooldown of Dragon Piercer. </td>
+</tr>
+<tr>
+    <td>BeastTamer</td>
+    <td>Spawner</td>
+    <td><h4>Abilities</h4><br><strong>Level 33: </strong> Feral Roar - A roar the disables the usage of enemies Pets for 10 seconds. <br> <strong>Level 35: </strong> Feral Strike - For the next 4 hits, your tame willheal for half the damage they do <br> <strong>Level 43: </strong>Primal Fury - Unleash the power within yourself and your companion. For a short duration, both you and your beast enter a primal rage state. 30 focus drain <br> <strong> Level 48: </strong> Call of the Wild - Answer the nature's call and temporarily summon one of your stable companion to fight by your side <br> <h4> Passives</h4> <br> <strong> Level 30: </strong>Alpha Predator - Allows the ability to tame high-level mobs <br> <strong>level 30: </strong>Beastial Swiftness - Increased movement speed while riding a mount</td>
+</tr>
+</table>
+
+<table>
+<tr>
+    <th>Image</th>
+    <th>Class</th>
+    <th>Role</th>
+    <th>Description</th>
+</tr>
+<tr>
+    <td><img class="class-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/9/96/StrikerIcon.png/revision/latest?cb=20250320211850"></td>
+    <td>Striker</td>
+    <td>DPS + Burst damage</td>
+    <td>"Talent is the ability to prove one's strength. Gambling their future, believing in themselves and their dreams, and proving to the world their strength is real."</td>
+</tr>
+</table>
+ <table>
+<p class="subclass-title">Striker Subclass</p>
+<table class="subclass-table">
+<tr>
+    <th>Subclass</th>
+    <th>Specialty</th>
+    <th>Description</th>
+</tr>
+<tr>
+    <td>Asura</td>
+    <td>Insane Combos <br> "Ah, this will do. It's just you, and me. TIME TO RAISE SOME HELL!"</td>
+    <td><h4>Abilities</h4> <Br> <strong> Level 30: </strong>Asura's Crash - Every time you do an aerial attack, you can press Asura's Crash to hit them with a powerful punch in the air. <br> - Physical : 20 <br> - Focus Drain : 20 <br> <strong>Level 30: </strong>Limit Breaker Evolution - Asura's Wrath - After landing Asura's Crash, you are able to use this move to enable a power boost that boosts your attack and movement speed by 10% for 45 seconds. <br> - So long that you obtain Wrath with Asura's Crash, Asura's Wrath can be reused to stack the damage, speed buff and refresh the duration.<br> - While Asura's Wrath is active, Asura's Crash heals you, the healing increasing with repeated usage of Asura's Wrath <Br> <strong> Level 38 : </strong> <br> Asura's Eclipse - At maximum Wrath, unleash a relentless blitz upon your target, consuming all wrath to lock them in a devastating, inescapable combo. <br> - Physical : 45 <br> - Focus Drain : 40 <br> <strong> Level 43 : </strong>  Demon Breaker - The One and Only Demon Step. <Br> - Focus Drain : 25 <br> <h4>Passive</h4> <br> <strong>Level 30: </strong> Wrath - Landing Asura's Crash will give you Wrath (+5% Damage, +5% Damage Reduction, 8 seconds) <br> - Wrath is consumed to activate Asura's Wrath </td>
+</tr>
+<tr>
+    <td>Monk</td>
+    <td>Spirit Forms</td>
+    <td><h4>Abilities</h4> <br> <strong> Level 30 : </strong> Spririt Shift - Allows the user to enter the spirit form of one of three animals. <br> - Panther - 10% Movement speed for 30s <br> - Wolf - 10% damage boost for 30s <br> - Bear - 10$ damage reductionf or 30s <Br> <strong> Level 30 : </strong> Spirit Burst - Allows the user to perform a unique attack based on their spirit animal <br> - Panther Form - Does multiple spinning kicks in the air on the target and does a final kick throwing them where you're facing <Br> - Wolf form - does 3 slashes with the final slash healing you and bleeding the target <br> - Bear Form - You lunge where you're facing and smash the ground doing AOE damage and making the target airborne <br> <h4>Passive</h4> <Br> <strong>Level 30 : </strong> Spirit Finisher - Allows the user to teleport behind a target if spirit shift is used after Spirit Burst <Br> <strong> Level 33 : </strong> Spirit cleanse - There is a chance to reset  the cooldown of spirit Burst after landing Spirit Burst Finisher </td>
+</tr>
+
+</tr>
+
+</table>
+<table>
+    <tr>
+    <th>Image</th>
+    <th>Class</th>
+    <th>Role</th>
+    <th>Description</th>
+</tr>
+
+<tr>
+    <td><img class="class-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/5/54/PriestIcon.png/revision/latest?cb=20250320211924"></td>
+    <td>Priest</td>
+    <td>Support + Dps</td>
+    <td>"javis, smite them"</td>
+</tr>
+ </table>
+ <table>
+<p class="subclass-title">Priest Subclass</p>
+<table class="subclass-table">
+<tr>
+    <th>Subclass</th>
+    <th>Specialty</th>
+    <th>Description</th>
+</tr>
+<tr>
+    <td>Cleric</td>
+    <td>Support</td>
+    <td> <h4>Abilities</h4><br><strong>Level 33 : </strong> Clarity - For 2 seconds, spells have no mana cost and you gain additional magical crit chance <br> <strong> Level 38 : </strong> Angelic Guardian - Bless an ally, increasing their healing recieved. Blessed allies are immediately revived upon death <br> <strong> Level 43 : </strong> Blessing of Harmony - Attack a sigil to an ally. The marked ally will gain 50% of any healing done to any party member, including yourself. <br> <strong>Level 48 : </strong> Diving Resonance - Channel a Divine Sphere that hovers above your head for 20 seconds, while active, nearby party members recieve healing overtime in a radius around yourself <br> <h4> Passive</h4> <br> <strong> Level 30 : </strong> <br> Angelic Wings- Change to grant the Angelic Wings status effect after casting Holy Light or Flash Heal, granting 25% cooldown reduction speed, allowing mana to regenerate during casting, and increases mana regeneration significantly for 12 seconds. <Br><strong>LEvel 35 : </strong><br>Divine Healing - Healing effects also grant 20% of their healing to yourself </td>
+</tr>
+</table>
+
+<table>
+       <tr>
+    <th>Image</th>
+    <th>Class</th>
+    <th>Role</th>
+    <th>Description</th>
+</tr>
+
+<tr>
+    <td><img class="class-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/d/d6/Katana_Logo.png/revision/latest?cb=20250616012845"></td>
+    <td>Samurai</td>
+    <td>Dps + Poison</td>
+    <td>"Honor and precision define the path of the Samurai."</td>
+</tr>
+ </table>
+<table>
+<p class="subclass-title">Samurai Subclass</p>
+<table class="subclass-table">
+<tr>
+    <th>Subclass</th>
+    <th>Specialty</th>
+    <th>Description</th>
+</tr>
+<tr>
+    <Td>Orochi</Td>
+    <td>Defensive Dps</td>
+    <td><h4>Abilities</h4> <br> <strong>Level 31: </strong> <br> Orochi Counter - Draw your blade back to unleash a devastataing stab upon being hit <br> <strong> Level 40 : <Br> Bare Fangs - Unleash the Great Serpent, poisoning any prey caught with your blade <br> <strong>Level 45 : </strong> <br> Moon Cutter - Cutting the moon <br> <h4>Passive</h4> <br><strong>Level 36 : </strong> <br> Trained body - Gain extra Stamina Scaling with Agility (10%)</td>
+</tr>
+
+
+</table>
+</section>
+
+</main>
+
+<footer>
+&copy; 2026 Rune Slayer. All rights reserved.
+</footer>
+
+</body>
+</html>

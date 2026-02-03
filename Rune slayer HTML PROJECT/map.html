@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maps & Locations | Rune Slayer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family:'Roboto', sans-serif;
+    background: linear-gradient(to bottom, #1a1a2e, #162447, #1f4068);
+    color:#fff;
+}
+
+header {
+    background: rgba(0,0,0,0.7);
+    padding:2rem;
+    text-align:center;
+    font-family:'Press Start 2P', cursive;
+    font-size:2rem;
+    border-bottom:2px solid #fca311;
+}
+
+nav {
+    background: rgba(0,0,0,0.6);
+    padding:1rem 0;
+}
+
+nav ul {
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+nav ul li { margin:0 1.5rem; }
+
+nav ul li a {
+    color:#fca311;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav ul li a:hover { color:#e5e5e5; }
+
+main {
+    padding:2rem;
+    max-width:1200px;
+    margin:auto;
+}
+
+section {
+    background: rgba(0,0,0,0.5);
+    padding:2rem;
+    margin-bottom:2rem;
+    border-radius:10px;
+}
+
+h2 {
+    color:#fca311;
+    margin-bottom:1rem;
+}
+
+table {
+    width:100%;
+    border-collapse:collapse;
+    text-align:center;
+}
+
+th, td {
+    border:1px solid #444;
+    padding:0.8rem;
+}
+
+th {
+    background:#0f0f1f;
+    color:#fca311;
+}
+
+tr:nth-child(even) {
+    background: rgba(255,255,255,0.05);
+}
+
+.map-img {
+    width:100px;
+    height:auto;
+    border-radius:6px;
+}
+
+footer {
+    text-align:center;
+    padding:1rem;
+    background: rgba(0,0,0,0.7);
+    border-top:2px solid #fca311;
+}
+
+@media(max-width:768px){
+    nav ul { flex-direction:column; gap:1rem; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+Maps & Locations
+</header>
+
+
+<nav>
+<ul>
+    <li><a href="home.html">Home</a></li>
+    <li><a href="about.html">About the Game</a></li>
+    <li><a href="equipments.html">Equipments</a></li>
+    <li><a href="map.html">Map Layout & Locations</a></li>
+    <li><a href="contact.html">Contact Me</a></li>
+    <li><a href="class.html">Classes</a></li>
+</ul>
+</nav>
+<Style>
+.map-link { color:#4fc3f7; text-decoration:none; }
+.map-link:hover { text-decoration:underline; }
+.map-img {
+    width: 200px;   
+    height: auto;      
+    object-fit: cover;
+    border-radius: 4px;
+}
+</Style>
+
+
+<main>
+
+<!-- World Map -->
+<section>
+<h2>Villages</h2>
+<table>
+<tr>
+    <th>Image</th>
+    <th>Map Name</th>
+    <th>Description</th>
+</tr>
+<tr>
+    <td><img class="map-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/4/47/WayshireOverview.png/revision/latest/scale-to-width-down/650?cb=20250308171731" alt="World Map"></td>
+    <td>WayShire</td>
+    <td>A safe refuge, providing solace and protection to weary souls amidst the treacherous land.</td>
+</tr>
+<tr>
+    <td><img class="map-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/7/79/AshenshireOverview.png/revision/latest/scale-to-width-down/650?cb=20250327180449" alt="Town"></td>
+    <td>Ashenshire</td>
+    <td>An elevated village gracefully suspended among the towering Eldertrees.</td>
+</tr>
+<tr>
+    <td><img class="map-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/9/94/LakeshireOverview.png/revision/latest/scale-to-width-down/650?cb=20250327182230" alt="Town"></td>
+    <td>Lakeshire</td>
+    <td>A quiet fishing village nestled along the shores of the Great Lake.</td>
+</tr>
+<tr>
+    <td><img class="map-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/d/d0/TralorshireMain.png/revision/latest/scale-to-width-down/650?cb=20250707124147" alt="Town"></td>
+    <td>Tralorshire</td>
+    <td>A weathered seaside where salt staned homes and sunbaked paths earn peace amidst the roar of the sea.</td>
+</tr>
+<tr>
+    <td><img class="map-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/1/17/Tundra.png/revision/latest/scale-to-width-down/650?cb=20250707132642" alt="Town"></td>
+    <td>Wintershire</td>
+    <td>The Tundra is a harsh, frozen region filled with powerful enemies, extreme cold, and valuable resources.</td>
+</tr>
+</table>
+</section>
+
+<!-- Towns -->
+<section>
+<h2>Faction</h2>
+<table>
+<tr>
+    <th>Image</th>
+    <th>Location</th>
+    <th>Purpose</th>
+</tr>
+<tr>
+    <td><img class="map-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/b/b2/DemonSectOverview.png/revision/latest/scale-to-width-down/850?cb=20250317191525" alt="Town"></td>
+    <td>Demon Sect</td>
+    <td>A stronghold of darkness where demons emerge through a sinister portal.</td>
+</tr>
+<tr>
+    <td><img class="map-img" src="https://static.wikia.nocookie.net/rune-slayerrblx/images/6/6d/HolySectOverview.png/revision/latest/scale-to-width-down/850?cb=20250327203101" alt="City"></td>
+    <td>Holy Sect</td>
+    <td>A disciplined order of holy soldiers, sworn to defend the world from external threats.</td>
+</tr>
+</table>
+</section>
+
+
+
+</main>
+
+<footer>
+&copy; 2026 Rune Slayer. All rights reserved.
+</footer>
+
+</body>
+</html>
